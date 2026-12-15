@@ -52,6 +52,7 @@
       const group=papers.filter(p=>p.group===key).sort((a,b)=>b.year-a.year||a.order-b.order);
       return `<div class="publication-group"><h3 class="publication-group-title">${bi(zh,en)} <span>${group.length}</span></h3><div class="publication-list">${group.map(p=>`<article class="publication-item ${p.image?'with-image':''}" data-paper-id="${p.id}">${p.image?`<figure class="paper-figure"><button class="figure-button" type="button" data-figure="${p.id}" aria-label="${esc(bi('查看论文原图：','View original figure: ')+p.title)}"><img class="publication-image" src="${esc(p.image)}" alt="${esc(p.figureCaption)}" loading="lazy" width="122" height="78" style="object-fit:contain"></button><figcaption>${external(p.figureSource,esc(p.figureShort))}</figcaption></figure>`:''}<div class="publication-main"><div class="publication-meta"><span class="venue-badge">${esc(p.badge)}</span><time>${p.year}</time></div><h4>${esc(lang==='en'&&p.titleEn?p.titleEn:p.title)}</h4><p class="publication-authors">${highlight(p.authors)}</p><p class="publication-venue">${esc(p.publication)}</p><div class="publication-links">${p.url?external(p.url,bi('网页 ↗','Web ↗')):''}${p.pdfUrl?external(p.pdfUrl,bi('下载 ↓','PDF ↓')):''}${p.code?external(p.code,bi('代码 ↗','Code ↗')):''}</div></div></article>`).join('')}</div></div>`;
     }).join('');
+    document.dispatchEvent(new Event('papers-rendered'));
     document.querySelectorAll('[data-figure]').forEach(button=>button.addEventListener('click',()=>showFigure(button.dataset.figure)));
   }
   function showFigure(id) {
@@ -82,7 +83,7 @@
     renderContacts();renderAbout();renderEducation();renderPapers();renderOther();
     document.dispatchEvent(new Event('site-language-change'));
   }
-  $('#language').addEventListener('click',event=>{event.preventDefault();lang=lang==='zh'?'en':'zh';const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url);render()});
+  $('#language').addEventListener('click',event=>{event.preventDefault();document.dispatchEvent(new Event('before-language-change'));lang=lang==='zh'?'en':'zh';const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url);render()});
   document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('is-active',b===button);b.setAttribute('aria-pressed',String(b===button))});renderPapers()}));
   $('.menu-button').addEventListener('click',()=>{const isOpen=$('.main-nav').classList.toggle('is-open');$('.menu-button').setAttribute('aria-expanded',String(isOpen));$('.menu-button').setAttribute('aria-label',isOpen?bi('关闭导航','Close navigation'):bi('打开导航','Open navigation'))});
   document.querySelectorAll('.main-nav>a:not(.language-switch)').forEach(a=>a.addEventListener('click',()=>{$('.main-nav').classList.remove('is-open');$('.menu-button').setAttribute('aria-expanded','false')}));

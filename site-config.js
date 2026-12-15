@@ -10,8 +10,8 @@ window.SITE_CONFIG = {
     googleScholar: 'https://scholar.google.com/citations?user=cmuedQIAAAAJ&hl=zh-CN',
     orcid: 'https://orcid.org/0009-0009-8966-8595'
   },
-  // Snapshot of the user's public Scholar profile, updated from the user’s Scholar screenshot on 2026-11-08.
-  scholar: { citedby: 150, hindex: 4, i10index: 4, updated: '2026.11.08' },
+  // Snapshot of the user's public Scholar profile, updated from the user’s Scholar screenshot on 2026-12-15.
+  scholar: { citedby: 178, hindex: 4, i10index: 4, updated: '2026.12.15' },
   schools: [
     { url:'https://www.ecnu.edu.cn/', logo:'assets/schools/ecnu.gif', cityZh:'上海', cityEn:'Shanghai' },
     { url:'https://www.zjnu.edu.cn/', logo:'assets/schools/zjnu.gif', cityZh:'金华', cityEn:'Jinhua' },
