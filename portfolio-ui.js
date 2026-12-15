@@ -4,7 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const en=()=>document.documentElement.lang==='en';
 const bi=(zh,english)=>en()?english:zh, txt=v=>typeof v==='object'?v?.[en()?'en':'zh']:v;
 const paper=id=>papers.find(p=>p.id===id);
-const verified=()=>window.PORTFOLIO_VERIFIED||{papers:[],news:[]};
+const verified=()=>window.PORTFOLIO_VERIFIED||{papers:[]};
 const detail=id=>verified().papers.find(p=>p.id===id);
 const link=(href,label)=>`<a href="${esc(href)}">${esc(label)}</a>`;
 const external=(href,label)=>`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
@@ -19,13 +19,6 @@ function render(){
  const journals=window.LATEST_PROFILE.services.journals;
  const reviewIntro=bi('担任 '+journals.join('、')+' 等期刊审稿人。','I review for '+new Intl.ListFormat('en',{type:'conjunction'}).format(journals)+'.');
  $('#intro-text').innerHTML=[txt(P.about[0]),reviewIntro,txt(P.about[1])].map((p,i)=>`<p>${i===0?introLinks.reduce((html,[label,href])=>html.replace(esc(label),label==='智能教育博士研究生'?external(href,'智能教育')+'博士研究生':external(href,label)),esc(txt(p))):esc(txt(p))}</p>`).join('');
- $('#research-agenda').textContent=txt(P.agenda);
- $('#research-directions').innerHTML=P.directions.map((r,i)=>`<article class="research-direction"><span class="direction-number">0${i+1}</span><div><h3>${esc(txt(r.title))}</h3><p class="research-question">${esc(txt(r.question))}</p><p>${esc(txt(r.body))}</p><details class="related-studies"><summary>${bi('相关研究','Related Research')}</summary><ul>${r.papers.map(id=>`<li>${paperLink(id)}</li>`).join('')}</ul></details></div></article>`).join('');
- $('#research-vision').innerHTML=P.vision.map(v=>`<article class="portfolio-text-block"><h3>${esc(txt(v.title))}</h3><p>${esc(txt(v.body))}</p></article>`).join('');
- $('#selected-research').innerHTML=[1,3,4].map(id=>{const p=paper(id),d=detail(id===4?6:id),href=targetFor(id),tags=id===1?['SCI & SSCI',bi('JCR一区','JCR Q1')]:id===3?['SSCI & AHCI',bi('JCR一区','JCR Q1')]:['CSSCI'];return `<article class="selected-study"><a href="${href}"><img src="${p.image}" alt="${esc(p.figureCaption)}" loading="lazy"></a><div><span class="venue-badge">${esc(p.badge)}</span> ${tags.map(t=>`<span class="venue-badge">${esc(t)}</span>`).join(' ')}<h3>${link(href,en()&&p.titleEn?p.titleEn:p.title)}</h3><p>${esc(txt(d?.question)||'')}</p><p>${link(href,bi('查看成果 →','Explore this output →'))}</p></div></article>`}).join('');
- $('#news-list').innerHTML=verified().news.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(n=>`<li><time datetime="${n.date}">${n.date.replaceAll('-','.')}</time><div>${external(n.source,bi('论文正式发表：','Published: ')+(paper(n.id)?.title||n.title))}</div></li>`).join('')+`<li><time datetime="2026-07">2026.07</time><div>${bi('完成华东师范大学《人工智能教育》课程助教工作。','Completed my teaching assistantship for Artificial Intelligence in Education at ECNU.')}</div></li>`;
- // Dates use publisher publication histories, never made-up acceptance events.
- const newsItems=[...$('#news-list').children];newsItems.sort((a,b)=>b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime));$('#news-list').replaceChildren(...newsItems);
  for(const [i,project] of [...document.querySelectorAll('.project-item')].entries()){
   const existing=project.querySelector('.project-research-links');if(existing)existing.remove();
   const related=P.projectThemes[i];if(!related?.length)continue;
@@ -64,7 +57,6 @@ function reveal(hash){
 document.addEventListener('click',e=>{
  const a=e.target.closest('a[href^="#"]');
  if(!a||e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
- if(a.matches('.all-outputs-link'))$('[data-filter="all"]').click();
  reveal(a.hash);
 });
 window.addEventListener('hashchange',()=>{
@@ -75,7 +67,7 @@ window.addEventListener('hashchange',()=>{
 window.addEventListener('scroll',highlight,{passive:true});
 window.addEventListener('resize',highlight);
 document.addEventListener('papers-rendered',preparePapers);
-const positionSelector='.section-heading,.publication-item,.project-item,.research-direction,.study-detail[open]';
+const positionSelector='.section-heading,.publication-item,.project-item,.study-detail[open]';
 let previous,opened;
 document.addEventListener('before-language-change',()=>{
  const anchor=[...document.querySelectorAll(positionSelector)];

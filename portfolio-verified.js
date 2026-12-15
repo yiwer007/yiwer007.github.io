@@ -136,55 +136,5 @@ window.PORTFOLIO_VERIFIED = {
         "https://ajet.org.au/index.php/AJET/article/download/11512/2322"
       ]
     }
-  ],
-  "news": [
-    {
-      "id": 1,
-      "date": "2026-05-26",
-      "title": "An Explicit-Thinking LLM-Based Cognitive Apprenticeship Approach to Promote Students’ Metacognition, Higher Order Thinking Skills, and Learning Performance",
-      "source": "https://ieeexplore.ieee.org/document/11535285/"
-    },
-    {
-      "id": 2,
-      "date": "2026-02-10",
-      "title": "面向大语言模型系统能力培养的“三段式”实验教学设计——以ChatGLM-6B本地微调为例",
-      "source": "https://jyjs.cbpt.cnki.net/portal/journal/portal/client/paper/cd012c3ee66c14436b02205f2df37530"
-    },
-    {
-      "id": 4,
-      "date": "2025-04-21",
-      "title": "从单智能体到多智能体：大模型智能体支持下的激励型学习活动设计与实证研究",
-      "source": "https://xbjk.ecnu.edu.cn/CN/10.16382/j.cnki.1000-5560.2025.05.004"
-    },
-    {
-      "id": 7,
-      "date": "2025-09-08",
-      "title": "UCMIB-PNS: Balancing Sufficiency and Necessity With Probabilistic Causality and Cross-Modal Uncertainty in Multimodal Sentiment Analysis",
-      "source": "https://ieeexplore.ieee.org/document/11153045/"
-    },
-    {
-      "id": 9,
-      "date": "2025-11-26",
-      "title": "Effects of Personalized Generative AI on Student Creativity: Evidence from Creative Performance, Self-efficacy, and Attention Allocation",
-      "source": "https://link.springer.com/chapter/10.1007/978-981-95-4499-8_31"
-    },
-    {
-      "id": 3,
-      "date": "2025-05-09",
-      "title": "Enhancing student reading performance through a personalized two-tier problem-based learning approach with generative artificial intelligence",
-      "source": "https://www.nature.com/articles/s41599-025-04919-4"
-    },
-    {
-      "id": 5,
-      "date": "2024-05-27",
-      "title": "ChatPRCS: A Personalized Support System for English Reading Comprehension Based on ChatGPT",
-      "source": "https://ieeexplore.ieee.org/document/10539340/"
-    },
-    {
-      "id": 6,
-      "date": "2026-07-02",
-      "title": "From Single-Agent System to Multi-Agent System: Design and Empirical Study on Motivational Learning Activities Supported by LLM-Based Agents",
-      "source": "https://journal.hep.com.cn/fed/EN/10.3868/s110-021-026-0006-5"
-    }
   ]
 };
