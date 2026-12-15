@@ -74,152 +74,6 @@ window.LATEST_PROFILE = {
       }
     }
   ],
-  "projects": [
-    {
-      "title": {
-        "zh": "人工智能和教育深度融合研究",
-        "en": "Deep integration of artificial intelligence and education"
-      },
-      "funder": {
-        "zh": "教育部哲社科研究重大课题攻关项目",
-        "en": "Major Research Project in Philosophy and Social Sciences, Ministry of Education"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责生成式 AI 教学模式设计与实证研究",
-        "en": "Designing generative AI teaching models and conducting empirical research"
-      }
-    },
-    {
-      "title": {
-        "zh": "教学中人际互动实现知识建构的认知机制与演化规律研究",
-        "en": "Cognitive mechanisms and evolutionary patterns of knowledge construction through interpersonal interaction in teaching"
-      },
-      "funder": {
-        "zh": "国家自然科学基金重点项目",
-        "en": "Key Program, National Natural Science Foundation of China"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责学习互动过程建模与认知机制分析",
-        "en": "Modeling learning interaction processes and analyzing cognitive mechanisms"
-      }
-    },
-    {
-      "title": {
-        "zh": "多场景学习者认知与情感发展循证验证方法",
-        "en": "Evidence-based validation methods for learners’ cognitive and affective development across multiple settings"
-      },
-      "funder": {
-        "zh": "新一代人工智能国家科技创新重大专项子课题",
-        "en": "Subproject of the National Science and Technology Innovation Major Project on Next-Generation Artificial Intelligence"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责认知情感数据分析与循证验证",
-        "en": "Analyzing cognitive and affective data and conducting evidence-based validation"
-      }
-    },
-    {
-      "title": {
-        "zh": "基于大模型多智能体协同的在线学习者认知异常归因与适性引导研究",
-        "en": "Attributing online learners’ cognitive anomalies and providing adaptive guidance through collaborative LLM-based agents"
-      },
-      "funder": {
-        "zh": "国家自然科学基金面上项目",
-        "en": "General Program, National Natural Science Foundation of China"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责多智能体设计与适性引导研究",
-        "en": "Designing multi-agent systems and investigating adaptive guidance"
-      }
-    },
-    {
-      "title": {
-        "zh": "在线教育中基于注意力网络的认知负荷量化与干预研究",
-        "en": "Attention-network-based cognitive load quantification and intervention in online education"
-      },
-      "funder": {
-        "zh": "国家自然科学基金青年项目",
-        "en": "Young Scientists Fund, National Natural Science Foundation of China"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责学习行为建模与认知负荷分析",
-        "en": "Modeling learning behavior and analyzing cognitive load"
-      }
-    },
-    {
-      "title": {
-        "zh": "人工智能赋能下的高等教育生成式学习模式创新研究与实践",
-        "en": "Innovation and practice of AI-enabled generative learning models in higher education"
-      },
-      "funder": {
-        "zh": "浙江省高校重大人文社科攻关项目",
-        "en": "Major Humanities and Social Sciences Research Project for Universities in Zhejiang Province"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责 AI 学习模式设计与应用验证",
-        "en": "Designing AI learning models and validating their application"
-      }
-    },
-    {
-      "title": {
-        "zh": "生成式 AI 对学习者高阶思维的影响机制与提升策略研究",
-        "en": "Mechanisms and strategies for enhancing learners’ higher-order thinking through generative AI"
-      },
-      "funder": {
-        "zh": "浙江省哲社科规划重点课题",
-        "en": "Key Project, Zhejiang Provincial Philosophy and Social Sciences Planning"
-      },
-      "role": {
-        "zh": "核心成员",
-        "en": "Core member"
-      },
-      "responsibility": {
-        "zh": "负责高阶思维学习活动设计与机制分析",
-        "en": "Designing learning activities for higher-order thinking and analyzing underlying mechanisms"
-      }
-    },
-    {
-      "title": {
-        "zh": "面向高阶思维培养的生成式人工智能技术研究与应用实践",
-        "en": "Generative AI Technologies for Developing Higher-Order Thinking: Research and Practical Applications"
-      },
-      "funder": {
-        "zh": "浙江省大学生科技创新活动计划",
-        "en": "Zhejiang Provincial Science and Technology Innovation Program for University Students"
-      },
-      "role": {
-        "zh": "",
-        "en": ""
-      },
-      "responsibility": {
-        "zh": "",
-        "en": ""
-      }
-    }
-  ],
   "teaching": [
     {
       "period": "2026.03–2026.07",
@@ -272,6 +126,10 @@ window.LATEST_PROFILE = {
       "role": {
         "zh": "课程助教",
         "en": "Teaching assistant"
+      },
+      "description": {
+        "zh": "协助组织创客实践活动，指导学生将创意转化为设计方案，并在作品制作与测试过程中改进方案。",
+        "en": "Helped organize hands-on activities and guided students in turning ideas into designs and refining them as they built and tested their projects."
       }
     }
   ],
