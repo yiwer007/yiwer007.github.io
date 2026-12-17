@@ -74,65 +74,6 @@ window.LATEST_PROFILE = {
       }
     }
   ],
-  "teaching": [
-    {
-      "period": "2026.03–2026.07",
-      "course": {
-        "zh": "人工智能教育",
-        "en": "Artificial Intelligence in Education"
-      },
-      "school": {
-        "zh": "华东师范大学",
-        "en": "East China Normal University"
-      },
-      "role": {
-        "zh": "课程助教",
-        "en": "Teaching assistant"
-      },
-      "description": {
-        "zh": "协助课程教学与实践指导，参与生成式 AI、大语言模型及智能教育应用相关教学，指导学生开展 AI 教育应用项目设计与实践。",
-        "en": "Assisted with teaching and practical instruction in generative AI, large language models, and intelligent education applications; guided students in designing and implementing AI applications for education."
-      }
-    },
-    {
-      "period": "2023.09–2024.01",
-      "course": {
-        "zh": "现代教育技术",
-        "en": "Modern Educational Technology"
-      },
-      "school": {
-        "zh": "浙江师范大学",
-        "en": "Zhejiang Normal University"
-      },
-      "role": {
-        "zh": "课程助教",
-        "en": "Teaching assistant"
-      },
-      "description": {
-        "zh": "协助课程教学与实践指导，参与教学设计、数字教育资源开发及信息技术与教育教学融合相关教学，指导学生完成教学设计与数字化资源作品。",
-        "en": "Assisted with teaching and practical instruction in instructional design, digital educational resource development, and technology integration; guided students in creating instructional designs and digital learning resources."
-      }
-    },
-    {
-      "period": "2023.03–2023.07",
-      "course": {
-        "zh": "创客教育",
-        "en": "Maker Education"
-      },
-      "school": {
-        "zh": "浙江师范大学",
-        "en": "Zhejiang Normal University"
-      },
-      "role": {
-        "zh": "课程助教",
-        "en": "Teaching assistant"
-      },
-      "description": {
-        "zh": "协助组织创客实践活动，指导学生将创意转化为设计方案，并在作品制作与测试过程中改进方案。",
-        "en": "Helped organize hands-on activities and guided students in turning ideas into designs and refining them as they built and tested their projects."
-      }
-    }
-  ],
   "patents": [
     {
       "id": "CN202311484184.9",
